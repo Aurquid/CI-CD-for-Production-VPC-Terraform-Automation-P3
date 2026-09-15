@@ -19,6 +19,7 @@ This project demonstrates a secure CI/CD pipeline using Terraform and GitHub act
 * [Screenshots](#screenshots)
 
 # Architecture Diagram
+<img width="775" height="494" alt="CI_CDP3" src="https://github.com/user-attachments/assets/d597329c-1e78-4dc3-a14d-bebf1812e2ec" />
 
 # Pipeline Summary
 The CI/CD pipeline validates Terraform initialization ,plans resource changes, and applies to AWS while sharing a remote S3 backend with Project1. It authenticates through OIDC, IAM roles, and includes a manual destroy to prevent unintentional destruction. This setup provides validation and consistency to deployments but adds complexity to debugging  due to Terraform runs sent to GitHub Actions logs.
